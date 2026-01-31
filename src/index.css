@@ -3,7 +3,8 @@
 :root {
   font-family: 'Merriweather', serif;
   color: #141414;
-  background-color: #f3f3f3;
+  /* Asosiy fon rangi (agar yulduzlar yuklanmasa) */
+  background-color: #050a19;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
@@ -15,7 +16,7 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: #f3f3f3;
+  background-color: white;
 }
 
 #root {
@@ -35,5 +36,3 @@ button {
 ul {
   padding-left: 18px;
 }
-
-
