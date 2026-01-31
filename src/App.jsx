@@ -531,9 +531,6 @@ function App() {
             {t.scopusButton}
           </a>
         </div>
-        <div className="footer-meta">
-    
-        </div>
       </footer>
     </div>
   )
