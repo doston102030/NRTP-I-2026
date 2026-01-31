@@ -532,11 +532,7 @@ function App() {
           </a>
         </div>
         <div className="footer-meta">
-          {/* <div className="footer-contacts">
-            <div>{t.contacts.phone}</div>
-            <div>{t.contacts.address}</div>
-            <div>{t.contacts.email}</div>
-          </div> */}
+    
         </div>
       </footer>
     </div>
